@@ -5,7 +5,7 @@
 > Perfect Pixel 原项目（核心算法）：
 >  https://github.com/theamusing/perfectPixel
 
-本项目**仅提供 Perfect Pixel 的 ComfyUI 节点封装（插件皮）**，不包含核心算法实现本身。
+本项目**仅提供 Perfect Pixel 的 ComfyUI 节点封装**，不包含核心算法实现本身。
  节点运行时会调用 **Perfect Pixel 官方 Python 包** 中的实现，以保证算法始终与原作者保持一致。
 
 ------
